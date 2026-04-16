@@ -1,0 +1,7 @@
+server:
+  host: "localhost"
+  port: 34003
+
+persistence:
+  file: "kvstore.json"
+  auto_save_interval_seconds: 30

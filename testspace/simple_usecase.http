@@ -1,0 +1,20 @@
+###
+POST http://localhost:34003/set
+Content-Type: application/json"
+
+{"key":"config.ways","value":"2"}
+
+###
+GET http://localhost:34003/get?key=name
+
+###
+GET http://localhost:34003/get?key=config.mode
+
+###
+DELETE http://localhost:34003/delete
+Content-Type: application/json
+
+{"key":"name"}
+
+###
+GET http://localhost:34003/all
